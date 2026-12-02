@@ -86,7 +86,7 @@ header h1 + p {
 header ul {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 4px 24px;
+  gap: 4px 0px;
 }
 
 header ul li { margin-bottom: 2px; }
