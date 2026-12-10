@@ -7,9 +7,10 @@
 Сайт-резюме: Frontend / Fullstack-разработчик. Тёмная тема для просмотра в браузере, светлая — для печати и генерации PDF.
 
 ## Демо
-
-- **Сайт:** [https://nelim-dev.github.io/resume/](https://nelim-dev.github.io/resume/)
-- **PDF:** [Bagnenko_Nikolay_CV.pdf](Bagnenko_Nikolay_CV.pdf)
+- **Финтех резюме:** [https://nelim-dev.github.io/resume/fintech.html](https://nelim-dev.github.io/resume/fintech.html)
+- **PDF финтех:** [Bagnenko_Nikolay_Fintech.pdf](Bagnenko_Nikolay_Fintech.pdf)
+- **Веб резюме:** [https://nelim-dev.github.io/resume/](https://nelim-dev.github.io/resume/)
+- **PDF Веб:** [Bagnenko_Nikolay_CV.pdf](Bagnenko_Nikolay_CV.pdf)
 
 ## Стек
 
